@@ -1,0 +1,9 @@
+{
+ "r0_criterion_verdicts": 416,
+ "r0_pack_v1_errors": 20,
+ "r0_pack_v1_error_subs": 19,
+ "r0_pack_v2_errors": 6,
+ "all_rounds_pack_v2_errors": 11,
+ "live_probe_errors": 3,
+ "emulator_false_accepts": 10
+}

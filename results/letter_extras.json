@@ -1,0 +1,17 @@
+{
+ "cp_upper_0of30": 0.11570330822202779,
+ "cp_upper_0of135": 0.026955081583182855,
+ "deployable_mean_by_arm_round": {
+  "no-vendor|0": 15.692307692307692,
+  "no-vendor|1": 15.947368421052632,
+  "no-vendor|2": 15.851851851851851,
+  "original|0": 15.692307692307692,
+  "original|1": 16.0,
+  "original|2": 15.68421052631579,
+  "replicate|0": 15.692307692307692,
+  "replicate|1": 15.923076923076923,
+  "replicate|2": 15.545454545454545
+ },
+ "studyC_core_cost_usd": 36.992186999999994,
+ "studyC_basis": "probe_cloud_cost_usd (45-min stack cost) x2 (90 min) x85 stacks x3 runs"
+}

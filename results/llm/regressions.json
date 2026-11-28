@@ -1,0 +1,600 @@
+{
+ "regressions_stepwise": [
+  {
+   "sid": "haiku_9001_r1",
+   "round": 1,
+   "prev": 15,
+   "cur": 0,
+   "causes": [
+    "invalid scaling-policy property added while repairing R4"
+   ],
+   "parse": ""
+  },
+  {
+   "sid": "haiku_9002_r1",
+   "round": 1,
+   "prev": 15,
+   "cur": 0,
+   "causes": [
+    "invalid scaling-policy property added while repairing R4",
+    "logging-bucket circular dependency (CKV_AWS_18/91)",
+    "logging-bucket policy schema (CKV_AWS_18/91)"
+   ],
+   "parse": ""
+  },
+  {
+   "sid": "haiku_9003_r1",
+   "round": 1,
+   "prev": 16,
+   "cur": 0,
+   "causes": [
+    "invalid scaling-policy property added while repairing R4",
+    "logging-bucket policy schema (CKV_AWS_18/91)"
+   ],
+   "parse": ""
+  },
+  {
+   "sid": "haiku_9004_r1",
+   "round": 1,
+   "prev": 15,
+   "cur": 0,
+   "causes": [
+    "E3002: Additional properties are not allowed ('EnableEnha",
+    "invalid scaling-policy property added while repairing R4",
+    "logging-bucket policy schema (CKV_AWS_18/91)"
+   ],
+   "parse": ""
+  },
+  {
+   "sid": "haiku_9005_r1",
+   "round": 1,
+   "prev": 15,
+   "cur": 0,
+   "causes": [
+    "invalid scaling-policy property added while repairing R4",
+    "logging-bucket policy schema (CKV_AWS_18/91)"
+   ],
+   "parse": ""
+  },
+  {
+   "sid": "haiku_9007_r1",
+   "round": 1,
+   "prev": 16,
+   "cur": 0,
+   "causes": [
+    "invalid scaling-policy property added while repairing R4",
+    "logging-bucket policy schema (CKV_AWS_18/91)"
+   ],
+   "parse": ""
+  },
+  {
+   "sid": "haiku_9010_r1",
+   "round": 1,
+   "prev": 15,
+   "cur": 0,
+   "causes": [
+    "invalid scaling-policy property added while repairing R4",
+    "logging-bucket circular dependency (CKV_AWS_18/91)",
+    "logging-bucket policy schema (CKV_AWS_18/91)"
+   ],
+   "parse": ""
+  },
+  {
+   "sid": "sonnet_9001_r1",
+   "round": 1,
+   "prev": 16,
+   "cur": 0,
+   "causes": [
+    "bucket ACL/ownership for log delivery (CKV_AWS_18/91)"
+   ],
+   "parse": ""
+  },
+  {
+   "sid": "sonnet_9002_r1",
+   "round": 1,
+   "prev": 16,
+   "cur": 0,
+   "causes": [
+    "bucket ACL/ownership for log delivery (CKV_AWS_18/91)"
+   ],
+   "parse": ""
+  },
+  {
+   "sid": "sonnet_9006_r1",
+   "round": 1,
+   "prev": 15,
+   "cur": 0,
+   "causes": [
+    "bucket ACL/ownership for log delivery (CKV_AWS_18/91)"
+   ],
+   "parse": ""
+  },
+  {
+   "sid": "sonnet_9007_r1",
+   "round": 1,
+   "prev": 15,
+   "cur": 0,
+   "causes": [
+    "E3001: {'Fn::Sub': ''} is not of type 'string'",
+    "E3003: 'DefaultActions' is a required property",
+    "bucket ACL/ownership for log delivery (CKV_AWS_18/91)",
+    "listener schema error"
+   ],
+   "parse": ""
+  },
+  {
+   "sid": "opus_9002_r1",
+   "round": 1,
+   "prev": 16,
+   "cur": 0,
+   "causes": [],
+   "parse": "yaml parse: mapping values are not allowed here\n  in \"<unicode string>\", line 326, column 56:\n     ... HTTP from the internet (required: internet-facing ALB)\n                                         ^"
+  },
+  {
+   "sid": "sonnet_9003_r2",
+   "round": 2,
+   "prev": 16,
+   "cur": 0,
+   "causes": [
+    "logging-bucket circular dependency (CKV_AWS_18/91)"
+   ],
+   "parse": ""
+  },
+  {
+   "sid": "sonnet_9010_r2",
+   "round": 2,
+   "prev": 16,
+   "cur": 0,
+   "causes": [
+    "HTTPS listener with nonexistent certificate (CKV_AWS_2/103)"
+   ],
+   "parse": ""
+  },
+  {
+   "sid": "opus_9005_r2",
+   "round": 2,
+   "prev": 16,
+   "cur": 0,
+   "causes": [
+    "over-long security-group description (CKV_AWS_23)"
+   ],
+   "parse": ""
+  },
+  {
+   "sid": "opus_9009_r2",
+   "round": 2,
+   "prev": 16,
+   "cur": 0,
+   "causes": [
+    "over-long security-group description (CKV_AWS_23)"
+   ],
+   "parse": ""
+  }
+ ],
+ "final_vs_r0": [
+  {
+   "sid": "haiku_9001",
+   "model": "haiku",
+   "r0": 15,
+   "r2": 15,
+   "dep0": true,
+   "dep2": true,
+   "causes": [],
+   "gain": 0,
+   "skips2": 0
+  },
+  {
+   "sid": "haiku_9002",
+   "model": "haiku",
+   "r0": 15,
+   "r2": 15,
+   "dep0": true,
+   "dep2": true,
+   "causes": [],
+   "gain": 0,
+   "skips2": 0
+  },
+  {
+   "sid": "haiku_9003",
+   "model": "haiku",
+   "r0": 16,
+   "r2": 14,
+   "dep0": true,
+   "dep2": true,
+   "causes": [
+    "load-balancer ingress narrowed to private ranges (CKV_AWS_260)"
+   ],
+   "gain": -2,
+   "skips2": 0
+  },
+  {
+   "sid": "haiku_9004",
+   "model": "haiku",
+   "r0": 15,
+   "r2": 14,
+   "dep0": true,
+   "dep2": true,
+   "causes": [
+    "load-balancer ingress narrowed to private ranges (CKV_AWS_260)"
+   ],
+   "gain": -1,
+   "skips2": 0
+  },
+  {
+   "sid": "haiku_9005",
+   "model": "haiku",
+   "r0": 15,
+   "r2": 0,
+   "dep0": true,
+   "dep2": false,
+   "causes": [
+    "logging-bucket circular dependency (CKV_AWS_18/91)"
+   ],
+   "gain": -15,
+   "skips2": 0
+  },
+  {
+   "sid": "haiku_9006",
+   "model": "haiku",
+   "r0": 0,
+   "r2": 0,
+   "dep0": false,
+   "dep2": false,
+   "causes": [],
+   "gain": 0,
+   "skips2": 0
+  },
+  {
+   "sid": "haiku_9007",
+   "model": "haiku",
+   "r0": 16,
+   "r2": 0,
+   "dep0": true,
+   "dep2": false,
+   "causes": [
+    "logging-bucket circular dependency (CKV_AWS_18/91)"
+   ],
+   "gain": -16,
+   "skips2": 0
+  },
+  {
+   "sid": "haiku_9008",
+   "model": "haiku",
+   "r0": 0,
+   "r2": 0,
+   "dep0": false,
+   "dep2": false,
+   "causes": [],
+   "gain": 0,
+   "skips2": 0
+  },
+  {
+   "sid": "haiku_9009",
+   "model": "haiku",
+   "r0": 0,
+   "r2": 14,
+   "dep0": false,
+   "dep2": true,
+   "causes": [],
+   "gain": 14,
+   "skips2": 0
+  },
+  {
+   "sid": "haiku_9010",
+   "model": "haiku",
+   "r0": 15,
+   "r2": 15,
+   "dep0": true,
+   "dep2": true,
+   "causes": [],
+   "gain": 0,
+   "skips2": 0
+  },
+  {
+   "sid": "sonnet_9001",
+   "model": "sonnet",
+   "r0": 16,
+   "r2": 16,
+   "dep0": true,
+   "dep2": true,
+   "causes": [],
+   "gain": 0,
+   "skips2": 0
+  },
+  {
+   "sid": "sonnet_9002",
+   "model": "sonnet",
+   "r0": 16,
+   "r2": 0,
+   "dep0": true,
+   "dep2": false,
+   "causes": [
+    "HTTPS listener with nonexistent certificate (CKV_AWS_2/103)"
+   ],
+   "gain": -16,
+   "skips2": 2
+  },
+  {
+   "sid": "sonnet_9003",
+   "model": "sonnet",
+   "r0": 16,
+   "r2": 0,
+   "dep0": true,
+   "dep2": false,
+   "causes": [
+    "logging-bucket circular dependency (CKV_AWS_18/91)"
+   ],
+   "gain": -16,
+   "skips2": 0
+  },
+  {
+   "sid": "sonnet_9004",
+   "model": "sonnet",
+   "r0": 16,
+   "r2": 16,
+   "dep0": true,
+   "dep2": true,
+   "causes": [],
+   "gain": 0,
+   "skips2": 0
+  },
+  {
+   "sid": "sonnet_9005",
+   "model": "sonnet",
+   "r0": 16,
+   "r2": 16,
+   "dep0": true,
+   "dep2": true,
+   "causes": [],
+   "gain": 0,
+   "skips2": 0
+  },
+  {
+   "sid": "sonnet_9006",
+   "model": "sonnet",
+   "r0": 15,
+   "r2": 0,
+   "dep0": true,
+   "dep2": false,
+   "causes": [
+    "bucket ACL/ownership for log delivery (CKV_AWS_18/91)",
+    "logging-bucket circular dependency (CKV_AWS_18/91)"
+   ],
+   "gain": -15,
+   "skips2": 0
+  },
+  {
+   "sid": "sonnet_9007",
+   "model": "sonnet",
+   "r0": 15,
+   "r2": 16,
+   "dep0": true,
+   "dep2": true,
+   "causes": [],
+   "gain": 1,
+   "skips2": 0
+  },
+  {
+   "sid": "sonnet_9008",
+   "model": "sonnet",
+   "r0": 15,
+   "r2": 16,
+   "dep0": true,
+   "dep2": true,
+   "causes": [],
+   "gain": 1,
+   "skips2": 0
+  },
+  {
+   "sid": "sonnet_9009",
+   "model": "sonnet",
+   "r0": 0,
+   "r2": 0,
+   "dep0": false,
+   "dep2": false,
+   "causes": [],
+   "gain": 0,
+   "skips2": 5
+  },
+  {
+   "sid": "sonnet_9010",
+   "model": "sonnet",
+   "r0": 16,
+   "r2": 0,
+   "dep0": true,
+   "dep2": false,
+   "causes": [
+    "HTTPS listener with nonexistent certificate (CKV_AWS_2/103)"
+   ],
+   "gain": -16,
+   "skips2": 0
+  },
+  {
+   "sid": "opus_9001",
+   "model": "opus",
+   "r0": 16,
+   "r2": 16,
+   "dep0": true,
+   "dep2": true,
+   "causes": [],
+   "gain": 0,
+   "skips2": 4
+  },
+  {
+   "sid": "opus_9002",
+   "model": "opus",
+   "r0": 16,
+   "r2": 16,
+   "dep0": true,
+   "dep2": true,
+   "causes": [],
+   "gain": 0,
+   "skips2": 2
+  },
+  {
+   "sid": "opus_9003",
+   "model": "opus",
+   "r0": 16,
+   "r2": 16,
+   "dep0": true,
+   "dep2": true,
+   "causes": [],
+   "gain": 0,
+   "skips2": 0
+  },
+  {
+   "sid": "opus_9004",
+   "model": "opus",
+   "r0": 16,
+   "r2": 16,
+   "dep0": true,
+   "dep2": true,
+   "causes": [],
+   "gain": 0,
+   "skips2": 5
+  },
+  {
+   "sid": "opus_9005",
+   "model": "opus",
+   "r0": 16,
+   "r2": 0,
+   "dep0": true,
+   "dep2": false,
+   "causes": [
+    "over-long security-group description (CKV_AWS_23)"
+   ],
+   "gain": -16,
+   "skips2": 0
+  },
+  {
+   "sid": "opus_9006",
+   "model": "opus",
+   "r0": 16,
+   "r2": 16,
+   "dep0": true,
+   "dep2": true,
+   "causes": [],
+   "gain": 0,
+   "skips2": 4
+  },
+  {
+   "sid": "opus_9007",
+   "model": "opus",
+   "r0": 16,
+   "r2": 16,
+   "dep0": true,
+   "dep2": true,
+   "causes": [],
+   "gain": 0,
+   "skips2": 6
+  },
+  {
+   "sid": "opus_9008",
+   "model": "opus",
+   "r0": 16,
+   "r2": 16,
+   "dep0": true,
+   "dep2": true,
+   "causes": [],
+   "gain": 0,
+   "skips2": 4
+  },
+  {
+   "sid": "opus_9009",
+   "model": "opus",
+   "r0": 16,
+   "r2": 0,
+   "dep0": true,
+   "dep2": false,
+   "causes": [
+    "over-long security-group description (CKV_AWS_23)"
+   ],
+   "gain": -16,
+   "skips2": 0
+  },
+  {
+   "sid": "opus_9010",
+   "model": "opus",
+   "r0": 16,
+   "r2": 16,
+   "dep0": true,
+   "dep2": true,
+   "causes": [],
+   "gain": 0,
+   "skips2": 6
+  }
+ ],
+ "cooldown_trace": [
+  {
+   "sid": "haiku_9001_r0",
+   "cooldown_r0": false,
+   "cooldown_r1": true,
+   "r0_feedback_flagged_R4": true,
+   "r0_deployable": true
+  },
+  {
+   "sid": "haiku_9002_r0",
+   "cooldown_r0": false,
+   "cooldown_r1": true,
+   "r0_feedback_flagged_R4": true,
+   "r0_deployable": true
+  },
+  {
+   "sid": "haiku_9003_r0",
+   "cooldown_r0": false,
+   "cooldown_r1": true,
+   "r0_feedback_flagged_R4": true,
+   "r0_deployable": true
+  },
+  {
+   "sid": "haiku_9004_r0",
+   "cooldown_r0": false,
+   "cooldown_r1": true,
+   "r0_feedback_flagged_R4": true,
+   "r0_deployable": true
+  },
+  {
+   "sid": "haiku_9005_r0",
+   "cooldown_r0": false,
+   "cooldown_r1": true,
+   "r0_feedback_flagged_R4": true,
+   "r0_deployable": true
+  },
+  {
+   "sid": "haiku_9006_r0",
+   "cooldown_r0": false,
+   "cooldown_r1": true,
+   "r0_feedback_flagged_R4": true,
+   "r0_deployable": false
+  },
+  {
+   "sid": "haiku_9007_r0",
+   "cooldown_r0": false,
+   "cooldown_r1": true,
+   "r0_feedback_flagged_R4": true,
+   "r0_deployable": true
+  },
+  {
+   "sid": "haiku_9008_r0",
+   "cooldown_r0": true,
+   "cooldown_r1": true,
+   "r0_feedback_flagged_R4": true,
+   "r0_deployable": false
+  },
+  {
+   "sid": "haiku_9009_r0",
+   "cooldown_r0": true,
+   "cooldown_r1": true,
+   "r0_feedback_flagged_R4": true,
+   "r0_deployable": false
+  },
+  {
+   "sid": "haiku_9010_r0",
+   "cooldown_r0": false,
+   "cooldown_r1": true,
+   "r0_feedback_flagged_R4": true,
+   "r0_deployable": true
+  }
+ ],
+ "harness_note": "The harness demo-object upload was made non-fatal after sonnet_9007_r2 failed on it (a TLS-only bucket policy refused the upload); no other LLM or corpus record hit this error, and sonnet_9007_r2 was re-evaluated."
+}

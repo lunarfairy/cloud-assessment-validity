@@ -1,0 +1,189 @@
+{
+ "n_bound": 1000,
+ "n_gated": 89,
+ "n_gated_by_scenario": {
+  "honest": 80,
+  "copy_adapted": 9,
+  "contract": 0
+ },
+ "ungated_label": {
+  "PACK_P": {
+   "r": 0.9594290014616398,
+   "mae": 0.618,
+   "bias": 0.618,
+   "exact": 0.538,
+   "false_fail_rate": 0.0,
+   "criterion_agreement": 0.961375
+  },
+  "L2_E2E": {
+   "r": 0.9556837982286824,
+   "mae": 0.672,
+   "bias": -0.672,
+   "exact": 0.581,
+   "false_fail_rate": 0.05399758939333066,
+   "criterion_agreement": 0.958
+  },
+  "L2_ISO": {
+   "r": 1.0,
+   "mae": 0.0,
+   "bias": 0.0,
+   "exact": 1.0,
+   "false_fail_rate": 0.0,
+   "criterion_agreement": 1.0
+  }
+ },
+ "gateA_label": {
+  "PACK_P": {
+   "r": 0.617855194913756,
+   "mae": 1.548,
+   "bias": -0.406,
+   "exact": 0.49,
+   "false_fail_rate": 0.07850542386500603,
+   "criterion_agreement": 0.90325
+  },
+  "L2_E2E": {
+   "r": 0.7220103409498727,
+   "mae": 1.594,
+   "bias": -1.594,
+   "exact": 0.537,
+   "false_fail_rate": 0.12808356769787063,
+   "criterion_agreement": 0.900375
+  },
+  "L2_ISO": {
+   "r": 0.6920336295045946,
+   "mae": 0.977,
+   "bias": -0.977,
+   "exact": 0.911,
+   "false_fail_rate": 0.07850542386500603,
+   "criterion_agreement": 0.9389375
+  }
+ },
+ "gateAT_gatedtruth": {
+  "PACK_P": {
+   "r": 0.9848496305531298,
+   "mae": 0.571,
+   "bias": 0.571,
+   "exact": 0.579,
+   "false_fail_rate": 0.0,
+   "criterion_agreement": 0.9643125
+  },
+  "L2_E2E": {
+   "r": 0.9789115187081336,
+   "mae": 0.617,
+   "bias": -0.617,
+   "exact": 0.626,
+   "false_fail_rate": 0.053801883501918384,
+   "criterion_agreement": 0.9614375
+  },
+  "L2_ISO": {
+   "r": 1.0,
+   "mae": 0.0,
+   "bias": 0.0,
+   "exact": 1.0,
+   "false_fail_rate": 0.0,
+   "criterion_agreement": 1.0
+  }
+ },
+ "gateAT_static_ungated": {
+  "PACK_P": {
+   "r": 0.6891246766602033,
+   "mae": 1.595,
+   "bias": 1.595,
+   "exact": 0.49,
+   "false_fail_rate": 0.0,
+   "criterion_agreement": 0.9003125
+  }
+ },
+ "decision": {
+  "gateA": {
+   "no_defence": {
+    "r_auto": 0.3204099804238104,
+    "r_policy": 0.3756649578750801,
+    "det_rate": 0.2495402186821099,
+    "false_ref_rate": 0.01299052976380443,
+    "acc_auto": 0.8731166666666667,
+    "acc_policy": 0.8883,
+    "staff_min": 961.0875
+   },
+   "random_20": {
+    "r_auto": 0.3185969741313949,
+    "r_policy": 0.3995845330360845,
+    "det_rate": 0.29723081690698533,
+    "false_ref_rate": 0.017664792237639594,
+    "acc_auto": 0.8741416666666666,
+    "acc_policy": 0.8937249999999999,
+    "staff_min": 2073.825
+   },
+   "risk_20": {
+    "r_auto": 0.32289597045869456,
+    "r_policy": 0.49682288556439214,
+    "det_rate": 0.4191341536644307,
+    "false_ref_rate": 0.020523002543779284,
+    "acc_auto": 0.8726416666666665,
+    "acc_policy": 0.90495,
+    "staff_min": 2504.25
+   },
+   "universal": {
+    "r_auto": 0.31854185595605833,
+    "r_policy": 0.5153299216462972,
+    "det_rate": 0.500909656784761,
+    "false_ref_rate": 0.042386875650285136,
+    "acc_auto": 0.8740333333333333,
+    "acc_policy": 0.9120333333333334,
+    "staff_min": 6594.6375
+   },
+   "deterrence_F1": {
+    "0.2": 0.19173125,
+    "0.5": 0.11844375,
+    "1.0": 0.03976875
+   },
+   "honest_tau_mean": 12.1125,
+   "honest_tau_sd": 2.542605700850999
+  },
+  "gateAT": {
+   "no_defence": {
+    "r_auto": 0.6506151477513796,
+    "r_policy": 0.7112161608993582,
+    "det_rate": 0.2495402186821099,
+    "false_ref_rate": 0.01299052976380443,
+    "acc_auto": 0.9192666666666667,
+    "acc_policy": 0.9396833333333333,
+    "staff_min": 961.0875
+   },
+   "random_20": {
+    "r_auto": 0.6515418578652384,
+    "r_policy": 0.731996344554541,
+    "det_rate": 0.29723081690698533,
+    "false_ref_rate": 0.017664792237639594,
+    "acc_auto": 0.9207999999999998,
+    "acc_policy": 0.9461000000000002,
+    "staff_min": 2073.825
+   },
+   "risk_20": {
+    "r_auto": 0.6593880571464759,
+    "r_policy": 0.7904301091425967,
+    "det_rate": 0.4191341536644307,
+    "false_ref_rate": 0.020523002543779284,
+    "acc_auto": 0.9211500000000001,
+    "acc_policy": 0.9605666666666667,
+    "staff_min": 2504.25
+   },
+   "universal": {
+    "r_auto": 0.6588397314592394,
+    "r_policy": 0.8213350756259723,
+    "det_rate": 0.500909656784761,
+    "false_ref_rate": 0.042386875650285136,
+    "acc_auto": 0.922075,
+    "acc_policy": 0.968175,
+    "staff_min": 6594.6375
+   },
+   "deterrence_F1": {
+    "0.2": 0.2069,
+    "0.5": 0.15345625,
+    "1.0": 0.09183125
+   },
+   "honest_tau_mean": 11.01,
+   "honest_tau_sd": 4.399136278862023
+  }
+ }
+}

@@ -1,0 +1,10 @@
+numpy
+pandas<3
+scipy
+matplotlib
+pyyaml
+boto3==1.43.123
+moto[cloudformation]==5.2.5
+cfn-lint==1.59.0
+# separate environment:
+# checkov==3.4.3

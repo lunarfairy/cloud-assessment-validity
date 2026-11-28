@@ -1,0 +1,11 @@
+sid,round,lint_errors
+haiku_9008_r0,0,"('E3002', ""Additional properties are not allowed ('ScaleInCooldown' was unexpected)"") ('E3002', ""Additional properties are not allowed ('ScaleOutCooldown' was unexpected)"")"
+haiku_9009_r0,0,"('E3002', ""Additional properties are not allowed ('ScaleInCooldown' was unexpected)"") ('E3002', ""Additional properties are not allowed ('ScaleOutCooldown' was unexpected)"") ('E3002', ""Additional properties are not allowed ('ServerSideEncryptionConfiguration' was unexpected)"")"
+sonnet_9009_r0,0,"('E3002', ""Additional properties are not allowed ('EstimatedInstanceWarmup' was unexpected)"")"
+haiku_9001_r1,1,"('E3002', ""Additional properties are not allowed ('ScaleInCooldown' was unexpected)"") ('E3002', ""Additional properties are not allowed ('ScaleOutCooldown' was unexpected)"")"
+haiku_9008_r1,1,"('E3002', ""Additional properties are not allowed ('ScaleInCooldown' was unexpected)"") ('E3002', ""Additional properties are not allowed ('ScaleOutCooldown' was unexpected)"")"
+sonnet_9006_r1,1,"('E3045', ""A bucket with 'AccessControl' set should also have at least one 'OwnershipControl' configured"")"
+sonnet_9009_r1,1,"('E3002', ""Additional properties are not allowed ('BucketPolicy' was unexpected)"") ('E3002', ""Additional properties are not allowed ('EstimatedInstanceWarmup' was unexpected)"") ('E3045', ""A bucket with 'AccessControl' set should also have at least one 'OwnershipControl' configured"")"
+sonnet_9009_r2,2,"('E3030', ""'ObjectWriterPreferred' is not one of ['ObjectWriter', 'BucketOwnerPreferred', 'BucketOwnerEnforced']"")"
+opus_9005_r2,2,"('E3033', ""'Internet-facing ALB. Accepts HTTP/HTTPS from any client by design; this is a public web application endpoint. CKV_AWS_260 is an accepted, documented risk - see"")"
+opus_9009_r2,2,"('E3033', ""'Internet-facing load balancer. Public ingress on the listener port is inherent to this tier: requirement 2 of the assignment mandates an internet-facing ALB wi"")"

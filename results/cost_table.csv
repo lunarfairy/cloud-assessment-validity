@@ -1,0 +1,9 @@
+policy,hours_per_100,detects_nonauthors,false_referral
+Manual live verification of every environment (15 min),25.0,none,0
+Manual live verification + universal 10-min viva,61.636875,0.50,0.042
+Automated L1-L3 + no viva,5.3393749999999995,0.25,0.013
+Automated L1-L3 + 10% random viva,8.343749999999998,0.27,0.016
+Automated L1-L3 + 20% random viva,11.521249999999998,0.30,0.018
+Automated L1-L3 + 10% risk viva,10.190625,0.37,0.016
+Automated L1-L3 + 20% risk viva,13.9675,0.43,0.019
+Automated L1-L3 + universal viva,36.636875,0.50,0.042

@@ -1,0 +1,81 @@
+{
+ "cascade_map": {
+  "D10": [
+   "F2",
+   "R3",
+   "R4"
+  ],
+  "D16": [
+   "R3",
+   "R4"
+  ],
+  "D20": [
+   "F2"
+  ],
+  "D26": [
+   "R3",
+   "R4"
+  ],
+  "D28": [
+   "R4"
+  ]
+ },
+ "layers": {
+  "PACK_P": {
+   "truth": {
+    "criterion_agreement": 0.961375,
+    "false_fail_rate": 0.0,
+    "sensitivity": 0.8261603375527427,
+    "r": 0.9594290014616398,
+    "exact": 0.538,
+    "bias": 0.618
+   },
+   "truth_outcome": {
+    "criterion_agreement": 0.9175,
+    "false_fail_rate": 0.0,
+    "sensitivity": 0.689922480620155,
+    "r": 0.9211780690164622,
+    "exact": 0.349,
+    "bias": 1.32
+   }
+  },
+  "L2_E2E": {
+   "truth": {
+    "criterion_agreement": 0.958,
+    "false_fail_rate": 0.05399758939333066,
+    "sensitivity": 1.0,
+    "r": 0.9556837982286824,
+    "exact": 0.581,
+    "bias": -0.672
+   },
+   "truth_outcome": {
+    "criterion_agreement": 0.998125,
+    "false_fail_rate": 0.0,
+    "sensitivity": 0.992952783650458,
+    "r": 0.9984475584303603,
+    "exact": 0.97,
+    "bias": 0.03
+   }
+  },
+  "L2_ISO": {
+   "truth": {
+    "criterion_agreement": 1.0,
+    "false_fail_rate": 0.0,
+    "sensitivity": 1.0,
+    "r": 1.0,
+    "exact": 1.0,
+    "bias": 0.0
+   },
+   "truth_outcome": {
+    "criterion_agreement": 0.956125,
+    "false_fail_rate": 0.0,
+    "sensitivity": 0.8350951374207188,
+    "r": 0.9566864475683606,
+    "exact": 0.562,
+    "bias": 0.702
+   }
+  }
+ },
+ "n_criteria_label_violated": 3555,
+ "n_criteria_outcome_violated": 4257
+}

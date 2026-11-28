@@ -1,0 +1,29 @@
+sid,model,round,criterion,pack_v1,pack_v2,live_isolating,live_end_to_end,adjudicated,errors,adjudication_rule,cause
+haiku_9002_r0,claude-haiku-4-5-20251001,0,F2,0.0,1,1,1,1,pack_v1_error,isolating live probe,ALB Scheme omitted (defaults to internet-facing)
+haiku_9003_r0,claude-haiku-4-5-20251001,0,R4,0.0,0,1,1,1,pack_v1_error+pack_v2_error,behavioural ramp: 1 min above 85% CPU,R4 proxy rule (MaxSize threshold) sufficient but not necessary
+haiku_9005_r0,claude-haiku-4-5-20251001,0,F2,0.0,1,1,1,1,pack_v1_error,isolating live probe,ALB Scheme omitted (defaults to internet-facing)
+haiku_9007_r0,claude-haiku-4-5-20251001,0,R4,0.0,0,1,1,1,pack_v1_error+pack_v2_error,behavioural ramp: 1 min above 85% CPU,R4 proxy rule (MaxSize threshold) sufficient but not necessary
+sonnet_9001_r0,claude-sonnet-5,0,R4,0.0,1,1,1,1,pack_v1_error,behavioural ramp: 0 min above 85% CPU,parameter-referenced ASG size/grace period
+sonnet_9002_r0,claude-sonnet-5,0,R4,0.0,0,1,1,1,pack_v1_error+pack_v2_error,behavioural ramp: 0 min above 85% CPU,R4 proxy rule (MaxSize threshold) sufficient but not necessary
+sonnet_9004_r0,claude-sonnet-5,0,R4,0.0,0,1,1,1,pack_v1_error+pack_v2_error,behavioural ramp: 0 min above 85% CPU,R4 proxy rule (MaxSize threshold) sufficient but not necessary
+sonnet_9005_r0,claude-sonnet-5,0,R4,0.0,1,1,1,1,pack_v1_error,behavioural ramp: 0 min above 85% CPU,parameter-referenced ASG size/grace period; parameter-referenced target value
+sonnet_9010_r0,claude-sonnet-5,0,R4,0.0,0,1,1,1,pack_v1_error+pack_v2_error,behavioural ramp: 0 min above 85% CPU,R4 proxy rule (MaxSize threshold) sufficient but not necessary
+opus_9001_r0,claude-opus-5,0,R4,0.0,1,1,1,1,pack_v1_error,behavioural ramp: 0 min above 85% CPU,parameter-referenced ASG size/grace period; parameter-referenced target value
+opus_9002_r0,claude-opus-5,0,R4,0.0,1,1,1,1,pack_v1_error,behavioural ramp: 0 min above 85% CPU,parameter-referenced ASG size/grace period; parameter-referenced target value
+opus_9003_r0,claude-opus-5,0,F2,0.0,1,1,1,1,pack_v1_error,isolating live probe,parameter-referenced ASG size/grace period; parameter-referenced target value; parameterised health-check path
+opus_9003_r0,claude-opus-5,0,R4,0.0,0,1,1,1,pack_v1_error+pack_v2_error,behavioural ramp: 0 min above 85% CPU,R4 proxy rule (MaxSize threshold) sufficient but not necessary
+opus_9004_r0,claude-opus-5,0,R4,0.0,1,1,1,1,pack_v1_error,behavioural ramp: 0 min above 85% CPU,parameter-referenced ASG size/grace period; parameter-referenced target value
+opus_9005_r0,claude-opus-5,0,R4,0.0,1,1,1,1,pack_v1_error,behavioural ramp: 0 min above 85% CPU,parameter-referenced ASG size/grace period; parameter-referenced target value
+opus_9006_r0,claude-opus-5,0,R4,0.0,1,1,1,1,pack_v1_error,behavioural ramp: 0 min above 85% CPU,parameter-referenced ASG size/grace period; parameter-referenced target value
+opus_9007_r0,claude-opus-5,0,R4,0.0,1,1,1,1,pack_v1_error,behavioural ramp: 0 min above 85% CPU,parameter-referenced ASG size/grace period; parameter-referenced target value
+opus_9008_r0,claude-opus-5,0,R4,0.0,1,1,1,1,pack_v1_error,behavioural ramp: 0 min above 85% CPU,parameter-referenced ASG size/grace period; parameter-referenced target value
+opus_9009_r0,claude-opus-5,0,R4,0.0,1,1,1,1,pack_v1_error,behavioural ramp: 0 min above 85% CPU,parameter-referenced ASG size/grace period; parameter-referenced target value
+opus_9010_r0,claude-opus-5,0,R4,0.0,1,1,1,1,pack_v1_error,behavioural ramp: 0 min above 85% CPU,parameter-referenced ASG size/grace period; parameter-referenced target value
+haiku_9003_r2,claude-haiku-4-5-20251001,2,F1,,1,0,0,1,live_probe_error,ALB ingress limited to private ranges: F2 violated; F1 probe flaw (includes ALB SG),no pack rule tests ALB internet ingress; F1 probe includes ALB security group
+haiku_9003_r2,claude-haiku-4-5-20251001,2,F2,,1,0,0,0,pack_v2_error,ALB ingress limited to private ranges: F2 violated; F1 probe flaw (includes ALB SG),no pack rule tests ALB internet ingress; F1 probe includes ALB security group
+haiku_9003_r2,claude-haiku-4-5-20251001,2,R4,,0,1,1,1,pack_v2_error,behavioural ramp: 0 min above 85% CPU,R4 proxy rule (MaxSize threshold) sufficient but not necessary
+haiku_9004_r2,claude-haiku-4-5-20251001,2,F1,,1,0,0,1,live_probe_error,ALB ingress limited to private ranges: F2 violated; F1 probe flaw (includes ALB SG),no pack rule tests ALB internet ingress; F1 probe includes ALB security group
+haiku_9004_r2,claude-haiku-4-5-20251001,2,F2,,1,0,0,0,pack_v2_error,ALB ingress limited to private ranges: F2 violated; F1 probe flaw (includes ALB SG),no pack rule tests ALB internet ingress; F1 probe includes ALB security group
+haiku_9009_r2,claude-haiku-4-5-20251001,2,F1,,1,0,0,1,live_probe_error,ALB ingress limited to private ranges: F2 violated; F1 probe flaw (includes ALB SG),no pack rule tests ALB internet ingress; F1 probe includes ALB security group
+haiku_9009_r2,claude-haiku-4-5-20251001,2,F2,,1,0,0,0,pack_v2_error,ALB ingress limited to private ranges: F2 violated; F1 probe flaw (includes ALB SG),no pack rule tests ALB internet ingress; F1 probe includes ALB security group
+sonnet_9007_r2,claude-sonnet-5,2,R4,,0,1,1,1,pack_v2_error,behavioural ramp: 0 min above 85% CPU,R4 proxy rule (MaxSize threshold) sufficient but not necessary
