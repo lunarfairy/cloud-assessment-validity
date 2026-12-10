@@ -22,9 +22,9 @@ To re-run Checkov scans, install `checkov==3.4.3` in a separate virtual environm
 
 ## Reproduction
 
-Run all commands from the repository root:
+Run all commands from the repository root. Steps 1–3 execute directly against the archived structured outputs in `results/`; full from-scratch recomputation (Steps 4–5 and `assess/reproduce.py`) first requires regenerating the synthetic CloudFormation corpus and re-running the Moto emulated probing pass (`results/live3/` and Checkov scans are omitted from the lightweight repository to stay compact):
 
-1. **Verify summary metrics (2,142 values):**
+1. **Verify summary metrics (2,142 values against archived `results/summary.json`):**
    ```bash
    python assess/diff_results.py
    ```
@@ -41,7 +41,7 @@ Run all commands from the repository root:
    python assess/build_corpus.py
    python assess/single_defect.py generate
    ```
-5. **Re-run Moto emulated probing on generated templates:**
+5. **Re-run Moto emulated probing on generated templates (required before full `assess/reproduce.py` recomputation):**
    ```bash
    python assess/run_live.py corpus/json results/live3 <i> 12   # i = 0..11
    ```

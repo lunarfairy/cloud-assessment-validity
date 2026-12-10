@@ -26,17 +26,17 @@ def clean(ax):
 
 def fig1():
     fig, ax = plt.subplots(figsize=(7.0, 2.8)); ax.set_xlim(-1, 101); ax.set_ylim(0, 42); ax.axis("off")
-    boxes = [(0, 13, 16, 16, "Submission:\ntemplate,\nparameter file,\ndeployed stack", "#f0f0f0"),
-             (20, 23, 18, 15, "L1 Static policy:\nvendor checks,\ncourse pack", "#deebf7"),
-             (20, 1, 18, 18, "L2 Deployed system:\ncfn-lint gate,\ndescribe-only role,\nscoped probe role\n(emulated here)", "#c6dbef"),
-             (42, 12, 17, 17, "L3 Binding:\nissued values,\nnormalised\nsimilarity", "#9ecae1"),
+    boxes = [(0, 13, 15.8, 16, "Submission:\ntemplate,\nparameter file,\ndeployed stack", "#f0f0f0"),
+             (19.2, 23, 19.6, 15, "L1 Static policy:\nvendor checks,\ncourse pack", "#deebf7"),
+             (19.2, 1, 19.6, 18, "L2 Deployed system:\ncfn-lint gate,\ndescribe-only role,\nscoped probe role\n(emulated here)", "#c6dbef"),
+             (42.2, 12, 16.8, 17, "L3 Binding:\nissued values,\nnormalised\nsimilarity", "#9ecae1"),
              (63, 23, 15, 15, "Sampling:\nrandom or\nrisk-targeted", "#fdd0a2"),
              (63, 2, 15, 15, "L4 Oral\ndefence:\n10 min,\nsampled only", "#fdae6b"),
              (82, 13, 18, 16, "Mark, or referral\nto integrity\nprocess", "#f0f0f0")]
     for x, y, w, h, t, c in boxes:
         ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.4,rounding_size=1.2", fc=c, ec="#555555", lw=0.8))
-        ax.text(x + w / 2, y + h / 2, t, ha="center", va="center", fontsize=7)
-    for (x0, y0, x1, y1) in [(16.5, 22, 19.5, 30), (16.5, 20, 19.5, 10), (38.5, 30, 41.5, 24), (38.5, 10, 41.5, 16),
+        ax.text(x + w / 2, y + h / 2, t, ha="center", va="center", fontsize=6.6)
+    for (x0, y0, x1, y1) in [(16.3, 22, 18.7, 30), (16.3, 20, 18.7, 10), (39.3, 30, 41.7, 24), (39.3, 10, 41.7, 16),
                              (59.5, 24, 62.5, 30), (59.5, 19, 81.5, 21), (70.5, 22.5, 70.5, 17.5), (78.5, 10, 81.5, 16)]:
         ax.annotate("", xy=(x1, y1), xytext=(x0, y0), arrowprops=dict(arrowstyle="-|>", color="#555555", lw=0.8))
     ax.text(50, 41.3, "Automated for every student (L1-L3); human judgement in the sampled oral defence (L4) and the integrity process",
@@ -66,7 +66,7 @@ def fig2():
     ax.scatter(lab, y, color="#2171b5", s=18, zorder=2, label="label (root-cause) oracle")
     ax.scatter(out, y, color="#e6550d", marker="s", s=18, zorder=2, label="outcome oracle")
     ax.set_yticks(y); ax.set_yticklabels([LAB[L].replace("\n", " ") for L in Ls]); ax.invert_yaxis(); ax.set_xlim(0.89, 1.008)
-    ax.set_xlabel("criterion verdicts agreeing with oracle"); ax.set_title("Which probe is exact depends on the oracle", loc="left")
+    ax.set_xlabel("criterion verdicts agreeing with oracle"); ax.set_title("Probe agreement depends on the oracle", loc="left")
     ax.legend(frameon=False, loc="center left", bbox_to_anchor=(0.0, 0.73)); clean(ax); letter(ax, "b")
     fig.tight_layout(); fig.savefig(f"{OUT}/fig2_scoring.pdf", bbox_inches="tight"); plt.close(fig)
 
